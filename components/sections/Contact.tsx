@@ -16,9 +16,9 @@ interface FormErrors {
 
 export default function Contact() {
   const [formData, setFormData] = useState<FormData>({
-    name: 'Sean Kerbie A Ureta',
-    email: 'seankerbieureta@gmail.com',
-    message: 'Yo! Hallo, I am interested in working with you. Please let me know how we can collaborate!',
+    name: '',
+    email: '',
+    message: 'Hallo, I am interested in working with you. Please let me know how we can collaborate!',
   });
 
   const [errors, setErrors] = useState<FormErrors>({});
@@ -141,7 +141,7 @@ export default function Contact() {
                   className={`w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-800 dark:text-white dark:border-gray-700 ${
                     errors.email ? 'border-red-500' : 'border-gray-300'
                   }`}
-                  placeholder="your.email@example.com"
+                  placeholder="seankerbieureta@gmail.com"
                 />
                 {errors.email && (
                   <p className="mt-1 text-sm text-red-600">{errors.email}</p>
@@ -211,10 +211,10 @@ export default function Contact() {
                       Email
                     </p>
                     <a
-                      href="mailto:your.email@example.com"
+                      href="mailto:seankerbieureta@gmail.com"
                       className="text-blue-600 dark:text-blue-400 hover:underline"
                     >
-                      your.email@example.com
+                      seankerbieureta@gmail.com
                     </a>
                   </div>
                 </div>
@@ -241,10 +241,10 @@ export default function Contact() {
                       Phone
                     </p>
                     <a
-                      href="tel:+1234567890"
+                      href="tel:09398194447"
                       className="text-blue-600 dark:text-blue-400 hover:underline"
                     >
-                      +1 (234) 567-890
+                      09398194447
                     </a>
                   </div>
                 </div>
@@ -277,7 +277,7 @@ export default function Contact() {
                       Location
                     </p>
                     <p className="text-gray-600 dark:text-gray-400">
-                      Your City, Country
+                      Iloilo City, Philippines
                     </p>
                   </div>
                 </div>
