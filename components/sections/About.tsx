@@ -23,9 +23,9 @@ const About: React.FC = () => {
             <div className="mb-8">
               <h3 className="text-2xl font-semibold mb-4 text-gray-800">Introduction</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                I'm a passionate full-stack developer with a strong commitment to creating 
+                I'm a passionate developer with a strong commitment to creating 
                 intuitive and efficient web applications. With experience in modern technologies 
-                and frameworks, I strive to deliver high-quality solutions that solve real-world problems.
+                and frameworks, I strive to deliver solutions that solve real-world problems.
               </p>
             </div>
 
@@ -34,7 +34,7 @@ const About: React.FC = () => {
               <h3 className="text-2xl font-semibold mb-4 text-gray-800">Education</h3>
               <div className="border-l-4 border-blue-500 pl-4">
                 <h4 className="font-semibold text-gray-800">Bachelor's Degree in Computer Science</h4>
-                <p className="text-gray-600">University Name • Graduation Year</p>
+                <p className="text-gray-600">Central Philippine University</p>
               </div>
             </div>
 

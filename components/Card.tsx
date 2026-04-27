@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 
 export interface Project {
   id: string;
@@ -62,8 +62,7 @@ export const Card: React.FC<CardProps> = ({ project }) => {
               rel="noopener noreferrer"
               className="flex items-center gap-2 flex-1 justify-center bg-gray-900 dark:bg-gray-700 text-white px-4 py-2 rounded-lg hover:bg-gray-800 dark:hover:bg-gray-600 transition-colors duration-200"
             >
-              <Github size={16} />
-              <span className="text-sm font-medium">GitHub</span>
+
             </a>
           )}
 

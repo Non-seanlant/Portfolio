@@ -13,9 +13,8 @@ const Footer: React.FC = () => {
   ];
 
   const socialLinks = [
-    { href: 'https://github.com', label: 'GitHub', icon: 'github' },
-    { href: 'https://linkedin.com', label: 'LinkedIn', icon: 'linkedin' },
-    { href: 'https://twitter.com', label: 'Twitter', icon: 'twitter' },
+    { href: 'https://github.com/Non-seanlant', label: 'GitHub', icon: 'github' },
+    { href: 'https://www.linkedin.com/in/sean-kerbie-ureta-80384b406/', label: 'LinkedIn', icon: 'linkedin' },
   ];
 
   return (

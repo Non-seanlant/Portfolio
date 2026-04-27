@@ -16,9 +16,9 @@ interface FormErrors {
 
 export default function Contact() {
   const [formData, setFormData] = useState<FormData>({
-    name: '',
-    email: '',
-    message: '',
+    name: 'Sean Kerbie A Ureta',
+    email: 'seankerbieureta@gmail.com',
+    message: 'Yo! Hallo, I am interested in working with you. Please let me know how we can collaborate!',
   });
 
   const [errors, setErrors] = useState<FormErrors>({});
